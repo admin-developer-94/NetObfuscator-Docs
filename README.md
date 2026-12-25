@@ -11,7 +11,20 @@
 
 **NetObfuscator Studio** is a commercial-grade **.NET Obfuscator** engineered for deep IL and metadata protection, supporting **.NET Framework 4.x** and **Modern .NET (.NET 6 / 8 / 9 / 10)** — including WPF, WinForms, Console Apps, Class Libraries, and multi-project `.sln` / `.slnx` solutions.
 
-Unlike traditional obfuscators that break Reflection/MVVM/JSON or rely on static XOR patterns easily unpacked by `de4dot` / `NetReactorSlayer`, NetObfuscator Studio combines **smart auto-exclusions**, **polymorphic per-build encryption**, **O(1) cached string decryption**, and a **29-opcode IL Virtualization VM** with a modern **WPF Desktop UI**, **Headless CLI**, and **MSBuild NuGet integration**.
+Unlike traditional obfuscators that break Reflection/MVVM/JSON or rely on static XOR patterns easily unpacked by decompilers, NetObfuscator Studio combines **smart auto-exclusions**, **polymorphic per-build encryption**, **O(1) cached string decryption**, and a **29-opcode IL Virtualization VM** with a modern **WPF Desktop UI**, **Headless CLI**, and **MSBuild NuGet integration**.
+
+---
+
+## Screenshots
+
+### 1. Obfuscator Workspace & Protection Strength Meter
+![NetObfuscator Studio - Obfuscator](assets/screen1_obfuscator.png)
+
+### 2. Wildcard Exclusion Rules
+![NetObfuscator Studio - Exclusion Rules](assets/screen2_exclusions.png)
+
+### 3. Stack Trace Decoder
+![NetObfuscator Studio - Stack Trace Decoder](assets/screen3_decoder.png)
 
 ---
 
