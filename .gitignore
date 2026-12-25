@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+keys/
+artifacts/
+*.user
+*.suo
+*.obfproj
