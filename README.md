@@ -26,6 +26,9 @@ Unlike traditional obfuscators that break Reflection/MVVM/JSON or rely on static
 ### 3. Stack Trace Decoder
 ![NetObfuscator Studio - Stack Trace Decoder](assets/screen3_decoder.png)
 
+### 4. License Manager (with Blur Backdrop)
+![NetObfuscator Studio - License Manager](assets/screen4_license.png)
+
 ---
 
 ## Edition & Feature Matrix
