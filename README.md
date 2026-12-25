@@ -18,16 +18,16 @@ Unlike traditional obfuscators that break Reflection/MVVM/JSON or rely on static
 ## Screenshots
 
 ### 1. Obfuscator Workspace & Protection Strength Meter
-![NetObfuscator Studio - Obfuscator](assets/screen1_obfuscator.png)
+![NetObfuscator Studio - Obfuscator](assets/01_obfuscator_workspace.png)
 
 ### 2. Wildcard Exclusion Rules
-![NetObfuscator Studio - Exclusion Rules](assets/screen2_exclusions.png)
+![NetObfuscator Studio - Exclusion Rules](assets/02_exclusion_rules.png)
 
 ### 3. Stack Trace Decoder
-![NetObfuscator Studio - Stack Trace Decoder](assets/screen3_decoder.png)
+![NetObfuscator Studio - Stack Trace Decoder](assets/03_stack_trace_decoder.png)
 
 ### 4. License Manager (with Blur Backdrop)
-![NetObfuscator Studio - License Manager](assets/screen4_license.png)
+![NetObfuscator Studio - License Manager](assets/04_license_manager.png)
 
 ---
 
